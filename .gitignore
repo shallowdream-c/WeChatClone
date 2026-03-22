@@ -1,0 +1,41 @@
+# Visual Studio / .NET 常见忽略规则
+
+## 用户专属文件
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+## 构建输出
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rchive/
+[Bb]uild/
+
+## Visual Studio 缓存文件夹（非常重要！）
+.vs/
+
+## NuGet 包缓存
+packages/
+*.nuget.props
+*.nuget.targets
+
+## 测试结果
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+## 其他临时/日志文件
+*.log
+*.tmp
+*.cache
+Thumbs.db
+.DS_Store
+
+## 项目文件保留，但忽略用户修改的
+# WeChatClone.csproj.user   ← 这个可以忽略（用户设置）
+*.csproj.user
